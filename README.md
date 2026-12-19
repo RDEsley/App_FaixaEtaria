@@ -16,6 +16,12 @@
 
 ---
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Feito no curso de desenvolvimento Android da DIO para praticar lógica condicional com entrada do usuário. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+---
+
 ## 📌 Sobre o Projeto
 
 O **App_FaixaEtaria** é um aplicativo Android simples criado para demonstrar o uso de **estruturas condicionais em Java** dentro de um ambiente mobile.
@@ -103,10 +109,6 @@ App_FaixaEtaria/
 
 ---
 
-## 📸 Preview
-
-> 📱 Aplicativo Android que classifica automaticamente a faixa etária do usuário com base na idade informada.
-
 ---
 
 ## 📖 Aprendizados
@@ -127,29 +129,15 @@ Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) par
 
 ---
 
-## 👨‍💻 Desenvolvedor
-
 <div align="center">
 
-<img src="https://github.com/RDEsley.png" width="100" style="border-radius:50%" alt="Richard Esley"/>
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
 
-**Richard Esley**
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
 
-*Desenvolvedor Android | Criando coisas legais com código*
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-25D366?style=for-the-badge&logo=vercel&logoColor=white)](https://richardesley-dev.vercel.app/)
-[![Web Currículo](https://img.shields.io/badge/Currículo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://curriculo-richard-oliveira.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RDEsley)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardesley/)
-
-</div>
-
----
-
-<div align="center">
-
-⭐ **Se este projeto te ajudou, deixe uma estrela!** ⭐
-
-*Feito com 💚 e muito código...*
+<sub>Feito em Brasília, DF</sub>
 
 </div>
